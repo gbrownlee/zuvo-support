@@ -1,0 +1,20 @@
+/* Minimal, readable styles for a lightweight support page */
+:root { --maxw: 820px; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body { font-family: -apple-system, system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.6; }
+header { background: #f5f7fb; border-bottom: 1px solid #e6e8ee; }
+.container { max-width: var(--maxw); margin: 0 auto; padding: 24px; }
+h1, h2, h3 { line-height: 1.25; margin: 0.6em 0; }
+h1 { font-size: 2rem; }
+h2 { font-size: 1.3rem; margin-top: 1.8rem; }
+p, li { color: #1f2430; }
+a { color: #0b5fff; text-decoration: none; }
+a:hover { text-decoration: underline; }
+.cta { display: inline-block; padding: 10px 14px; border: 1px solid #0b5fff; border-radius: 6px; }
+footer { margin-top: 40px; font-size: 0.9rem; color: #6b7280; }
+code { background: #f2f3f6; padding: 2px 6px; border-radius: 4px; }
+.badge { display: inline-block; font-size: .8rem; background: #eef2ff; border: 1px solid #c7d2fe; color: #1d4ed8; padding: 2px 8px; border-radius: 999px; }
+.faq dt { font-weight: 600; margin-top: 1rem; }
+.faq dd { margin: .3rem 0 1rem 0; }
+ul { padding-left: 1.1rem; }
